@@ -1,0 +1,17 @@
+# C build files
+*.exe
+*.dll
+*.o
+*.obj
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# VS Code
+.vscode/
+git rm --cached hospital.dll
+git commit -m "Remove build files"
+git push
