@@ -74,8 +74,16 @@ for (int i = 0; i < appointmentCount; i++)
         printf("0. Exit\n");
         printf("===============================\n");
 
+
         printf("Enter your choice: ");
-        scanf("%d", &choice);
+
+        if (scanf("%d", &choice) != 1) {
+            int c;
+            while ((c = getchar()) != '\n' && c != EOF) {}
+            if (c == EOF) break;
+            choice = -1;
+        }
+
 
         switch (choice)
         {
@@ -306,7 +314,6 @@ for (int i = 0; i < appointmentCount; i++)
         default:
             printf("Invalid choice! Please try again.\n");
         }
-
     } while (choice != 0);
 
     return 0;
