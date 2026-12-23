@@ -2,7 +2,8 @@
 import customtkinter as ctk
 import ctypes
 from tkinter import messagebox
-
+import os
+os.makedirs("data", exist_ok=True)
 # ================= BACKEND =================
 
 backend = ctypes.CDLL("./hospital.dll")
