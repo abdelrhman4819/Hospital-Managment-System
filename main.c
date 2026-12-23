@@ -24,7 +24,7 @@ int subChoice;
 int id;
 int result;
 
-   loadDoctors(doctors, &doctorCount);
+loadDoctors(doctors, &doctorCount);
 loadPatients(patients, &patientCount);
 loadAppointments(appointments, &appointmentCount);
 
