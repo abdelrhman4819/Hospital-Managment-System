@@ -6,9 +6,10 @@
 #include "search.h"
 #include "sorting.h"
 #include "files.h"
-
+#include <direct.h>   
 int main()
 {
+    _mkdir("data");       
     Doctor doctors[100];
     int doctorCount = 0;
 
